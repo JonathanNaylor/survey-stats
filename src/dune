@@ -1,0 +1,3 @@
+(library
+ (name survey_stats)
+ (public_name survey-stats))
