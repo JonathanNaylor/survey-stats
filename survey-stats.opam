@@ -1,0 +1,24 @@
+opam-version: "2.0"
+version: "1.0.0"
+synopsis: "Sample size, margin of error and Cronbach's alpha for questionnaire surveys"
+description: """
+A small library with no dependencies for planning and checking questionnaire
+surveys. It covers sample size for proportions and means with finite population
+correction, margin of error, invitations needed for an expected response rate,
+Cronbach's alpha, corrected item-total correlations and alpha if an item is
+deleted."""
+maintainer: ["Jonathan Naylor <jonathnaylor@gmail.com>"]
+authors: ["Jonathan Naylor, The Academic Papers UK"]
+license: "MIT"
+homepage: "https://www.theacademicpapers.co.uk/"
+bug-reports: "https://github.com/JonathanNaylor/survey-stats/issues"
+dev-repo: "git+https://github.com/JonathanNaylor/survey-stats.git"
+depends: [
+  "ocaml" {>= "4.08"}
+  "dune" {>= "2.7"}
+]
+build: [
+  ["dune" "subst"] {dev}
+  ["dune" "build" "-p" name "-j" jobs "@install" "@runtest" {with-test}]
+]
+x-maintenance-intent: ["(latest)"]
