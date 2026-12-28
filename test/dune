@@ -1,0 +1,4 @@
+(test
+ (name test_survey_stats)
+ (package survey-stats)
+ (libraries survey-stats))
